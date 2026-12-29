@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Keeps this page out of search engines. A robots.txt can't do it here: search
+     engines only read the one at the root of npanti.github.io, and one that
+     blocked this page would stop them from seeing this line. -->
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>Blind Test</title>
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/page.css">
+</head>
+<body>
+<!-- The download links come from latest.json, which every release replaces, so
+     this page needs no change when a new version is published. -->
+<header>
+  <div class="langs"><button type="button" data-lang="fr">Français</button><button type="button" data-lang="en">English</button></div>
+  <div class="hero">
+    <div class="pitch">
+      <h1>Blind Test</h1>
+      <p class="fr">Le quiz musical à jouer à la maison. YouTube joue les morceaux, la télé affiche la partie et les téléphones servent de buzzers.</p>
+      <p class="en">The music quiz to play at home. YouTube plays the songs, the TV shows the game, and the phones are the buzzers.</p>
+      <div class="get">
+        <a class="dl" data-os="mac" href="https://github.com/npanti/blind-test-downloads#readme"><b><span class="fr">Télécharger pour Mac</span><span class="en">Download for Mac</span></b><small></small></a>
+        <a class="dl" data-os="windows" href="https://github.com/npanti/blind-test-downloads#readme"><b><span class="fr">Télécharger pour Windows</span><span class="en">Download for Windows</span></b><small></small></a>
+      </div>
+      <div class="onphone" hidden>
+        <p class="fr">Le jeu s’installe sur un ordinateur. Envoyez-vous le lien de cette page pour l’ouvrir là-bas.</p>
+        <p class="en">The game installs on a computer. Send yourself the link to this page and open it there.</p>
+        <button type="button" id="share"><span class="fr">Envoyer le lien</span><span class="en">Send the link</span></button>
+        <span id="copied" role="status" hidden><span class="fr">Lien copié</span><span class="en">Link copied</span></span>
+      </div>
+    </div>
+    <img class="face" src="site/face.svg" alt="" width="440" height="480">
+  </div>
+</header>
+
+<main>
+<section id="game">
+  <h2 class="fr">Le premier qui buzze répond</h2><h2 class="en">First to buzz answers</h2>
+  <div class="wide"><img class="fr" src="screenshots/buzz-fr.png" alt="La télé annonce que Zoé a buzzé en premier. À gauche, un téléphone avec le buzzer. À droite, celui de Zoé, qui a 9 secondes pour répondre." width="1600" height="690" loading="lazy"><img class="en" src="screenshots/buzz-en.png" alt="The TV says that Zoe buzzed first. On the left, a phone with the buzzer. On the right, Zoe’s phone, with 9 seconds to answer." width="1600" height="690" loading="lazy"></div>
+  <div class="three">
+    <figure><img class="fr" src="screenshots/join-fr.png" alt="La télé affiche un QR code à scanner et les huit joueurs avec leur personnage." width="1280" height="720" loading="lazy"><img class="en" src="screenshots/join-en.png" alt="The TV shows a QR code to scan and the eight players with their characters." width="1280" height="720" loading="lazy">
+      <figcaption><span class="fr">Scannez pour jouer</span><span class="en">Scan to join</span></figcaption></figure>
+    <figure><img class="fr" src="screenshots/answer-fr.png" alt="Le personnage de Zoé fait son spectacle sur la télé après une bonne réponse." width="1280" height="720" loading="lazy"><img class="en" src="screenshots/answer-en.png" alt="Zoe’s character puts on a show on the TV after a right answer." width="1280" height="720" loading="lazy">
+      <figcaption><span class="fr">Répondez juste</span><span class="en">Get it right</span></figcaption></figure>
+    <figure><img class="fr" src="screenshots/podium-fr.png" alt="Le podium de la fin, avec Zoé première, Léo deuxième et Hugo troisième." width="1280" height="720" loading="lazy"><img class="en" src="screenshots/podium-en.png" alt="The podium at the end, with Zoe first, Leo second and Hugo third." width="1280" height="720" loading="lazy">
+      <figcaption><span class="fr">Montez sur le podium</span><span class="en">Climb the podium</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="install">
+  <h2 class="fr">Installer le jeu</h2><h2 class="en">Install the game</h2>
+  <p class="lead fr">La première fois, votre ordinateur affiche un avertissement, parce que le jeu n’est pas enregistré auprès d’Apple ou de Microsoft. Ces étapes ne sont à faire qu’une fois.</p>
+  <p class="lead en">The first time, your computer shows a warning, because the game isn’t registered with Apple or Microsoft. You only do these steps once.</p>
+  <div class="two">
+    <div class="how" data-os="mac">
+      <h3><span class="fr">Sur Mac</span><span class="en">On a Mac</span></h3>
+      <ol class="fr">
+        <li>Ouvrez le zip et glissez « Blind Test » dans votre dossier <b>Applications</b>.</li>
+        <li>Double-cliquez dessus à cet endroit, puis fermez l’avertissement. Ne choisissez pas « Placer dans la corbeille ».</li>
+        <li>Ouvrez le menu Apple &gt; <b>Réglages Système</b> &gt; <b>Confidentialité et sécurité</b>, puis descendez jusqu’à <b>Sécurité</b>.</li>
+        <li>À côté de « Blind Test », cliquez sur <b>Ouvrir quand même</b> et confirmez. Si le bouton n’y est pas, double-cliquez à nouveau sur le jeu.</li>
+      </ol>
+      <ol class="en">
+        <li>Open the zip and drag “Blind Test” to your <b>Applications</b> folder.</li>
+        <li>Double-click it there, then close the warning. Don’t choose “Move to Trash”.</li>
+        <li>Open the Apple menu &gt; <b>System Settings</b> &gt; <b>Privacy &amp; Security</b>, and scroll down to <b>Security</b>.</li>
+        <li>Next to “Blind Test”, click <b>Open Anyway</b> and confirm. If the button isn’t there, double-click the game again.</li>
+      </ol>
+      <p class="fr">Pour arrêter le jeu, faites un clic droit sur son icône dans le Dock, puis <b>Quitter</b>.</p>
+      <p class="en">To stop the game, right-click its icon in the Dock and choose <b>Quit</b>.</p>
+    </div>
+    <div class="how" data-os="windows">
+      <h3><span class="fr">Sur Windows</span><span class="en">On Windows</span></h3>
+      <ol class="fr">
+        <li>Ouvrez le zip et sortez-en le dossier.</li>
+        <li>Double-cliquez sur « Blind Test » dans ce dossier.</li>
+        <li>Dans la fenêtre bleue, cliquez sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</li>
+        <li>Si Windows demande d’autoriser le réseau, cochez <b>Réseaux privés</b> et acceptez.</li>
+      </ol>
+      <ol class="en">
+        <li>Open the zip and drag the folder out of it.</li>
+        <li>Double-click “Blind Test” in that folder.</li>
+        <li>In the blue window, click <b>More info</b>, then <b>Run anyway</b>.</li>
+        <li>If Windows asks to allow the network, tick <b>Private networks</b> and accept.</li>
+      </ol>
+      <p class="fr">Gardez la petite fenêtre de texte ouverte pendant la partie. Fermez-la pour arrêter le jeu.</p>
+      <p class="en">Keep the small text window open while you play. Close it to stop the game.</p>
+    </div>
+  </div>
+</section>
+
+<section id="know">
+  <h2 class="fr">Bon à savoir</h2><h2 class="en">Good to know</h2>
+  <ul class="fr">
+    <li>L’ordinateur et les téléphones doivent être sur le même Wi-Fi. Si l’ordinateur demande d’autoriser les connexions du réseau, acceptez, sinon les téléphones ne peuvent pas rejoindre la partie.</li>
+    <li>Le jeu se met à jour à chaque ouverture : vous ne le téléchargez qu’une fois. Il lui faut une connexion internet pour s’ouvrir.</li>
+    <li>Le jeu envoie à son créateur des statistiques d’utilisation, dont les playlists et les morceaux joués, mais jamais les noms des joueurs.</li>
+  </ul>
+  <ul class="en">
+    <li>The computer and the phones need to be on the same Wi-Fi. If the computer asks to allow connections from the network, say yes, or the phones can’t join.</li>
+    <li>The game updates itself each time you open it, so you only download it once. It needs an internet connection to open.</li>
+    <li>The game sends its maker usage statistics, including the playlists and songs played, but never the players’ names.</li>
+  </ul>
+</section>
+</main>
+<script src="site/page.js"></script>
+</body>
+</html>
