@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 24 460 502"><path d="M396 262Q452 236 494 262L470 284L496 312Q444 318 392 292Z" fill="#dba200"/>
+<path d="M122 190L92 34L236 104ZM390 190L420 34L276 104Z" fill="#d9630a"/>
+<path d="M104 540V286Q104 100 256 100T408 286V540Z" fill="#ff8a1f"/>
+<path d="M346 126Q408 172 408 286V540H330Q380 330 346 126Z" fill="#d9630a" opacity=".45"/>
+<path d="M104 238Q256 214 408 238V318Q256 296 104 318Z" fill="#ffd23f"/>
+<path d="M330 252Q366 262 408 262M322 284Q362 280 408 294" stroke="#c79300" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M98 250Q108 94 256 94T414 250" fill="none" stroke="#fff" stroke-width="36"/>
+<rect x="56" y="206" width="76" height="140" rx="34" fill="#0c8d88"/><rect x="380" y="206" width="76" height="140" rx="34" fill="#0c8d88"/>
+<rect x="56" y="200" width="76" height="132" rx="34" fill="#1fd6cf"/><rect x="380" y="200" width="76" height="132" rx="34" fill="#1fd6cf"/>
+<path d="M172 366Q256 480 340 366Z" fill="#2a0a5e"/><path d="M212 403Q256 446 300 403Q256 384 212 403Z" fill="#ff4f9a"/></svg>
