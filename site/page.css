@@ -74,6 +74,10 @@ nav a{padding:10px 16px;border-radius:14px;background:var(--deep);text-decoratio
 #start li::before{content:counter(n);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:14px;background:var(--orange);color:var(--ink);font:400 26px/46px Lilita,system-ui,sans-serif;text-align:center}
 #start li b{color:var(--yellow)}
 .tip{margin-top:30px;max-width:52em;padding:20px 24px;border-radius:20px;background:var(--deep)}
+#ads{margin-top:40px;max-width:none;background:var(--yellow);color:var(--ink)}
+#ads h3{font-size:28px}#ads p{margin-top:10px;max-width:52em}
+.stores{display:flex;flex-wrap:wrap;gap:10px}
+.stores a{padding:10px 20px;border-radius:14px;background:var(--ink);color:#fff;text-decoration:none}
 .pic img{width:100%;border-radius:20px;box-shadow:0 0 0 3px #a98bf0,0 12px 0 var(--shadow)}
 #play .pic img{padding:16px;background:#4a18b5}
 .nw{white-space:nowrap}
