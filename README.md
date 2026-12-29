@@ -13,6 +13,14 @@ Un quiz musical à jouer à la maison : YouTube joue les morceaux, la télé aff
 
 ## Français
 
+<img src="screenshots/buzz-fr.png" alt="La télé annonce que Zoé a buzzé en premier. À gauche, un téléphone avec le buzzer. À droite, celui de Zoé, qui a 9 secondes pour répondre." width="100%">
+
+| Scannez pour jouer | Répondez juste | Montez sur le podium |
+|:---:|:---:|:---:|
+| <img src="screenshots/join-fr.png" alt="La télé affiche un QR code à scanner et les huit joueurs avec leur personnage." width="240"> | <img src="screenshots/answer-fr.png" alt="Le personnage de Zoé fait son spectacle sur la télé après une bonne réponse." width="240"> | <img src="screenshots/podium-fr.png" alt="Le podium de la fin, avec Zoé première, Léo deuxième et Hugo troisième." width="240"> |
+
+### Installer le jeu
+
 1. Ouvrez le zip.
 2. Sur Mac, glissez « Blind Test » dans votre dossier **Applications**, puis double-cliquez dessus à cet endroit. Sur Windows, sortez le dossier du zip, puis double-cliquez sur « Blind Test » dans ce dossier.
 3. La première fois, votre ordinateur affiche un avertissement, parce que le jeu n'est pas enregistré auprès d'Apple ou de Microsoft. Suivez les étapes ci-dessous, une seule fois.
@@ -42,6 +50,14 @@ Gardez la petite fenêtre de texte ouverte pendant la partie. Fermez-la pour arr
 - Le jeu envoie à son créateur des statistiques d'utilisation, dont les playlists et les morceaux joués, mais jamais les noms des joueurs.
 
 ## English
+
+<img src="screenshots/buzz-en.png" alt="The TV says that Zoe buzzed first. On the left, a phone with the buzzer. On the right, Zoe's phone, with 9 seconds to answer." width="100%">
+
+| Scan to join | Get it right | Climb the podium |
+|:---:|:---:|:---:|
+| <img src="screenshots/join-en.png" alt="The TV shows a QR code to scan and the eight players with their characters." width="240"> | <img src="screenshots/answer-en.png" alt="Zoe's character puts on a show on the TV after a right answer." width="240"> | <img src="screenshots/podium-en.png" alt="The podium at the end, with Zoe first, Leo second and Hugo third." width="240"> |
+
+### Install the game
 
 1. Open the zip.
 2. On a Mac, drag "Blind Test" to your **Applications** folder, then double-click it there. On Windows, drag the folder out of the zip, then double-click "Blind Test" in that folder.
