@@ -39,6 +39,7 @@ Gardez la petite fenêtre de texte ouverte pendant la partie. Fermez-la pour arr
 
 - Si l'ordinateur demande d'autoriser les connexions du réseau, acceptez. Sur Windows, cochez **Réseaux privés**. Sinon, les téléphones ne peuvent pas rejoindre la partie.
 - Le jeu se met à jour à chaque ouverture : vous ne le téléchargez qu'une fois. Il lui faut une connexion internet pour s'ouvrir.
+- Le jeu envoie à son créateur des statistiques d'utilisation, dont les playlists et les morceaux joués, mais jamais les noms des joueurs.
 
 ## English
 
@@ -68,3 +69,4 @@ Keep the small text window open while you play. Close it to stop the game.
 
 - If the computer asks to allow connections from the network, say yes. On Windows, tick **Private networks**. Without this, the phones can't join.
 - The game updates itself each time you open it, so you only download it once. It needs an internet connection to open.
+- The game sends its maker usage statistics, including the playlists and songs played, but never the players' names.
