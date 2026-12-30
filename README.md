@@ -6,8 +6,8 @@ Un quiz musical à jouer à la maison : YouTube joue les morceaux, la télé aff
 
 ## Download / Télécharger
 
-- **[Mac](https://github.com/npanti/blind-test-downloads/raw/main/41/Blind-Test-Mac.zip)**
-- **[Windows](https://github.com/npanti/blind-test-downloads/raw/main/41/Blind-Test-Windows.zip)**
+- **[Mac](https://github.com/npanti/blind-test-downloads/raw/main/42/Blind-Test-Mac.zip)**
+- **[Windows](https://github.com/npanti/blind-test-downloads/raw/main/42/Blind-Test-Windows.zip)**
 
 **[Installer le jeu en français](#français)** · **[Install the game in English](#english)**
 
@@ -41,7 +41,7 @@ Vous avez déjà une version Mac qui s'ouvre dans une fenêtre de texte ? Elle m
 1. Dans la fenêtre bleue, cliquez sur **Informations complémentaires**.
 2. Cliquez sur **Exécuter quand même**.
 
-Gardez la petite fenêtre de texte ouverte pendant la partie. Fermez-la pour arrêter le jeu.
+Pour arrêter le jeu, faites un clic droit sur son icône dans la barre des tâches, puis **Fermer la fenêtre**. Un clic sur cette icône rouvre l'écran du maître du jeu.
 
 ### Ensuite
 
@@ -79,7 +79,7 @@ Do you have a Mac version that opens in a text window? It still works. To get th
 1. In the blue window, click **More info**.
 2. Click **Run anyway**.
 
-Keep the small text window open while you play. Close it to stop the game.
+To stop the game, right-click its icon in the taskbar and choose **Close window**. A click on this icon opens the game master screen again.
 
 ### After that
 
