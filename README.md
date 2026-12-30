@@ -6,8 +6,8 @@ Un quiz musical à jouer à la maison : YouTube joue les morceaux, la télé aff
 
 ## Download / Télécharger
 
-- **[Mac](https://github.com/npanti/blind-test-downloads/raw/main/38/Blind-Test-Mac.zip)**
-- **[Windows](https://github.com/npanti/blind-test-downloads/raw/main/38/Blind-Test-Windows.zip)**
+- **[Mac](https://github.com/npanti/blind-test-downloads/raw/main/39/Blind-Test-Mac.zip)**
+- **[Windows](https://github.com/npanti/blind-test-downloads/raw/main/39/Blind-Test-Windows.zip)**
 
 **[Installer le jeu en français](#français)** · **[Install the game in English](#english)**
 
