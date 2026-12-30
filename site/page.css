@@ -93,6 +93,7 @@ dd{margin:6px 0 0}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:52px;align-items:start;margin-top:24px}
 .split.small{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
 .split .pic{position:sticky;top:28px}
+.split h3{margin-top:34px;font-size:28px;color:var(--yellow)}
 .split p{margin-top:18px}.split p.en:first-child,.split p.fr:first-child,.split p.fr:first-child+p{margin-top:0}
 #ideas .how ul{margin-top:14px;padding:0;list-style:none}
 #ideas .how{padding:26px}#ideas .how h3{font-size:28px}
