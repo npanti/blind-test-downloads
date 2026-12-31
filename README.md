@@ -47,7 +47,7 @@ Pour arrêter le jeu, faites un clic droit sur son icône dans la barre des tâc
 
 - Si l'ordinateur demande d'autoriser les connexions du réseau, acceptez. Sur Windows, cochez **Réseaux privés**. Sinon, les téléphones ne peuvent pas rejoindre la partie.
 - Le jeu se met à jour à chaque ouverture : vous ne le téléchargez qu'une fois. Il lui faut une connexion internet pour s'ouvrir.
-- Le jeu envoie à son créateur des statistiques d'utilisation, dont les playlists, les morceaux joués et le lieu approximatif (pays et ville), mais jamais les noms des joueurs.
+- Le jeu envoie à son créateur des statistiques d'utilisation, dont les playlists, les morceaux joués et le lieu approximatif (pays et ville), mais jamais les noms des joueurs. En cas de problème, il envoie aussi l'erreur, ce que le jeu était en train de faire et le navigateur utilisé.
 
 ## English
 
@@ -85,4 +85,4 @@ To stop the game, right-click its icon in the taskbar and choose **Close window*
 
 - If the computer asks to allow connections from the network, say yes. On Windows, tick **Private networks**. Without this, the phones can't join.
 - The game updates itself each time you open it, so you only download it once. It needs an internet connection to open.
-- The game sends its maker usage statistics, including the playlists and songs played and roughly where (country and city), but never the players' names.
+- The game sends its maker usage statistics, including the playlists and songs played and roughly where (country and city), but never the players' names. When something goes wrong, it also sends the error, what the game was doing and which browser was used.
