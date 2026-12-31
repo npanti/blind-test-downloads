@@ -1,0 +1,46 @@
+# Tests a finished version of the game before players get it. It only runs in a
+# test branch. Players' copies only look at the main branch.
+name: Test the game
+on:
+  push:
+    branches-ignore: [main]
+    paths: ["publictest/**"]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-latest, copies: mac-arm64 }
+          - { os: macos-26-intel, copies: mac-amd64 }
+          - { os: windows-latest, copies: windows-amd64 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - name: Keep these tests out of the game's statistics
+        run: |
+          if [ "$RUNNER_OS" = Windows ]; then
+            echo "127.0.0.1 eu.i.posthog.com" >> /c/Windows/System32/drivers/etc/hosts
+          else
+            echo "127.0.0.1 eu.i.posthog.com" | sudo tee -a /etc/hosts
+          fi
+      - name: Unpack the test copies
+        run: |
+          mkdir copies
+          python=$(command -v python3 || command -v python)
+          "$python" -c "import sys, tarfile; tarfile.open(sys.argv[1]).extractall('copies')" "publictest/${{ matrix.copies }}.tar.xz"
+      - name: Update an old copy to a new one
+        run: |
+          cd copies
+          BLINDTEST_PREBUILT=$(node -p "process.cwd()") ./tests -test.v -test.count=1 -test.run "Update|SaysDown"
+      - name: Open the finished game and play
+        if: ${{ !cancelled() }}
+        run: |
+          npm install --no-save --no-package-lock --no-audit --no-fund playwright-core@1.63.0
+          node publictest/play.js
