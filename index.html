@@ -12,7 +12,7 @@
 <link rel="icon" href="site/icon.svg" type="image/svg+xml">
 <!-- Browsers keep these files for 10 minutes. Change the v= in both pages, here
      and at the end, whenever page.css or page.js changes. -->
-<link rel="stylesheet" href="site/page.css?v=092dd2ce">
+<link rel="stylesheet" href="site/page.css?v=846de419">
 </head>
 <body>
 <!-- The download links come from latest.json, which every release replaces, so
@@ -81,18 +81,41 @@
       <ol class="fr">
         <li>Ouvrez le zip et sortez-en le dossier.</li>
         <li>Double-cliquez sur « Blind Test » dans ce dossier.</li>
-        <li>Dans la fenêtre bleue, cliquez sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</li>
+        <li>Dans la fenêtre bleue, cliquez sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>. Windows bloque le jeu sans ce bouton ? <a href="#smart">Suivez ces étapes</a>.</li>
         <li>Si Windows demande d’autoriser le réseau, cochez <b>Réseaux privés</b> et acceptez.</li>
       </ol>
       <ol class="en">
         <li>Open the zip and drag the folder out of it.</li>
         <li>Double-click “Blind Test” in that folder.</li>
-        <li>In the blue window, click <b>More info</b>, then <b>Run anyway</b>.</li>
+        <li>In the blue window, click <b>More info</b>, then <b>Run anyway</b>. Does Windows block the game without this button? <a href="#smart">Follow these steps</a>.</li>
         <li>If Windows asks to allow the network, tick <b>Private networks</b> and accept.</li>
       </ol>
       <p class="fr">Pour arrêter le jeu, faites un clic droit sur son icône dans la barre des tâches, puis <b>Fermer la fenêtre</b>.</p>
       <p class="en">To stop the game, right-click its icon in the taskbar and choose <b>Close window</b>.</p>
     </div>
+  </div>
+  <div class="how" id="smart">
+    <h3><span class="fr">Si Windows bloque le jeu sans proposer « Exécuter quand même »</span><span class="en">If Windows blocks the game without offering “Run anyway”</span></h3>
+    <p class="fr">C’est sans doute le <b>Contrôle intelligent des applications</b> (Smart App Control) de Windows 11. Il ne permet pas d’autoriser un seul jeu : il faut le désactiver le temps de jouer.</p>
+    <p class="en">This is probably <b>Smart App Control</b>, a part of Windows 11. It can’t allow just one game, so you need to turn it off while you play.</p>
+    <ol class="fr">
+      <li>Installez d’abord toutes les mises à jour de Windows, dans <b>Paramètres</b> &gt; <b>Windows Update</b>, puis redémarrez. Sans les mises à jour de novembre 2026 ou plus récentes, vous risquez de ne pas pouvoir réactiver cette protection sans réinitialiser Windows.</li>
+      <li>Dans le menu Démarrer, cherchez et ouvrez <b>Sécurité Windows</b>.</li>
+      <li>Ouvrez <b>Contrôle des applications et du navigateur</b>, puis <b>Paramètres du Contrôle intelligent des applications</b>.</li>
+      <li>Choisissez <b>Désactivé</b> et confirmez si Windows le demande.</li>
+      <li>Ouvrez « Blind Test ». Si la fenêtre bleue s’affiche, cliquez sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</li>
+      <li>Après la partie, arrêtez le jeu, revenez au même endroit et choisissez <b>Activé</b>.</li>
+    </ol>
+    <ol class="en">
+      <li>First install every Windows update, in <b>Settings</b> &gt; <b>Windows Update</b>, then restart. Without the updates from November 2026 or later, you may not be able to turn this protection back on without resetting Windows.</li>
+      <li>In the Start menu, search for <b>Windows Security</b> and open it.</li>
+      <li>Open <b>App &amp; browser control</b>, then <b>Smart App Control settings</b>.</li>
+      <li>Choose <b>Off</b>, and confirm if Windows asks.</li>
+      <li>Open “Blind Test”. If the blue window appears, click <b>More info</b>, then <b>Run anyway</b>.</li>
+      <li>After the game, stop Blind Test, go back to the same place and choose <b>On</b>.</li>
+    </ol>
+    <p class="fr">Tant qu’elle est désactivée, cette protection ne vérifie plus aucune application : évitez d’ouvrir d’autres fichiers téléchargés. Une fois réactivée, elle bloquera sans doute à nouveau le jeu. Refaites alors les étapes 2 à 6 à chaque partie.</p>
+    <p class="en">While it is off, this protection doesn’t check any app, so avoid opening other downloaded files. Once it is back on, it will probably block the game again. If so, repeat steps 2 to 6 each time you play.</p>
   </div>
 </section>
 

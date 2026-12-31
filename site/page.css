@@ -53,6 +53,9 @@ figcaption{margin-top:20px;font:400 24px/1.1 Lilita,system-ui,sans-serif;color:v
 .how li::marker{color:#c25a00;font-family:Lilita,system-ui,sans-serif;font-weight:400;font-size:22px}
 .how p{margin-top:18px;padding-top:16px;border-top:3px solid #e6dcfb}
 .how b{color:#5a1fd1}
+#smart{margin-top:34px;scroll-margin-top:20px}
+#smart p:not(ol~p){border:0;padding:0}
+#smart ol,#smart p{max-width:50em}
 #know{background:var(--teal);color:var(--ink)}
 #know h2{text-shadow:none}
 #know ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:24px;padding:0;list-style:none}

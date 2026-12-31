@@ -43,6 +43,19 @@ Vous avez déjà une version Mac qui s'ouvre dans une fenêtre de texte ? Elle m
 
 Pour arrêter le jeu, faites un clic droit sur son icône dans la barre des tâches, puis **Fermer la fenêtre**. Un clic sur cette icône rouvre l'écran du maître du jeu.
 
+#### Si Windows bloque le jeu sans proposer « Exécuter quand même »
+
+C'est sans doute le **Contrôle intelligent des applications** (Smart App Control) de Windows 11. Il ne permet pas d'autoriser un seul jeu : il faut le désactiver le temps de jouer.
+
+1. Installez d'abord toutes les mises à jour de Windows, dans **Paramètres** > **Windows Update**, puis redémarrez. Sans les mises à jour de novembre 2026 ou plus récentes, vous risquez de ne pas pouvoir réactiver cette protection sans réinitialiser Windows.
+2. Dans le menu Démarrer, cherchez et ouvrez **Sécurité Windows**.
+3. Ouvrez **Contrôle des applications et du navigateur**, puis **Paramètres du Contrôle intelligent des applications**.
+4. Choisissez **Désactivé** et confirmez si Windows le demande.
+5. Ouvrez « Blind Test ». Si la fenêtre bleue s'affiche, cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+6. Après la partie, arrêtez le jeu, revenez au même endroit et choisissez **Activé**.
+
+Tant qu'elle est désactivée, cette protection ne vérifie plus aucune application : évitez d'ouvrir d'autres fichiers téléchargés. Une fois réactivée, elle bloquera sans doute à nouveau le jeu. Refaites alors les étapes 2 à 6 à chaque partie.
+
 ### Ensuite
 
 - Si l'ordinateur demande d'autoriser les connexions du réseau, acceptez. Sur Windows, cochez **Réseaux privés**. Sinon, les téléphones ne peuvent pas rejoindre la partie.
@@ -80,6 +93,19 @@ Do you have a Mac version that opens in a text window? It still works. To get th
 2. Click **Run anyway**.
 
 To stop the game, right-click its icon in the taskbar and choose **Close window**. A click on this icon opens the game master screen again.
+
+#### If Windows blocks the game without offering "Run anyway"
+
+This is probably **Smart App Control**, a part of Windows 11. It can't allow just one game, so you need to turn it off while you play.
+
+1. First install every Windows update, in **Settings** > **Windows Update**, then restart. Without the updates from November 2026 or later, you may not be able to turn this protection back on without resetting Windows.
+2. In the Start menu, search for **Windows Security** and open it.
+3. Open **App & browser control**, then **Smart App Control settings**.
+4. Choose **Off**, and confirm if Windows asks.
+5. Open "Blind Test". If the blue window appears, click **More info**, then **Run anyway**.
+6. After the game, stop Blind Test, go back to the same place and choose **On**.
+
+While it is off, this protection doesn't check any app, so avoid opening other downloaded files. Once it is back on, it will probably block the game again. If so, repeat steps 2 to 6 each time you play.
 
 ### After that
 
